@@ -37,7 +37,7 @@ export async function inspectUnit(api: FUniver, file: OfficeFile) {
         .map((sheet) => ({
           sheetId: sheet.getSheetId(),
           range: 'A1:H12',
-          cellData: sheet.getRange('A1:H12').getCellDatas(),
+          cellData: sheet.getRange('A1:H12').getCellDataGrid(),
         })),
     };
   if (file.type === 'base')
